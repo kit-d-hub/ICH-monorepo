@@ -1,124 +1,40 @@
-# \# ICH Monorepo
 
-# 
+# ICH Monorepo
 
-# \## About
+Personal learning repository for the Python Developer program at IT Career Hub.
 
-# 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-# This repository contains my learning materials, practical exercises,
+### Repository structure
 
-# and homework assignments completed during my Python Developer
+```
+ICH-monorepo/
+├── Python/
+│   └── homework/
+├── SQL/
+│   └── homework/
+├── Linux-Git/
+│   └── homework/
+├── .gitignore
+└── README.md
+```
 
-# training at IT Career Hub.
+### Course subjects
 
-# 
+| Subject | Description |
+| --- | --- |
+| [Python](./Python) | Programming and practical exercises |
+| [SQL](./SQL) | Relational databases and queries |
+| [Linux & Git](./Linux-Git) | Command line and version control |
 
-# The repository follows a monorepo approach, combining multiple
+### Organization
 
-# course subjects into a single Git repository.
+Homework assignments are grouped by subject and lesson within a single Git repository.
 
-# 
+The repository is continuously updated throughout the training program.
 
-# \## Repository Structure
+---
 
-# 
-
-# ```text
-
-# ICH-monorepo/
-
-# ├── Python/
-
-# │   └── homework/
-
-# ├── SQL/
-
-# │   └── homework/
-
-# ├── Linux-Git/
-
-# │   └── homework/
-
-# ├── .gitignore
-
-# └── README.md
-
-# ```
-
-# 
-
-# \## Course Subjects
-
-# 
-
-# | Subject | Description |
-
-# |---------|-------------|
-
-# | Python | Python programming, algorithms, and practical exercises. |
-
-# | SQL | Relational databases, SQL queries, and database management. |
-
-# | Linux \& Git | Linux command line, version control, and Git workflows. |
-
-# 
-
-# \## Repository Organization
-
-# 
-
-# \- Each course subject has its own directory.
-
-# \- Homework assignments are organized by lesson.
-
-# \- All course materials are managed within a single Git repository.
-
-# \- New assignments are added to the corresponding subject directory.
-
-# \- Changes are tracked through descriptive Git commits.
-
-# 
-
-# \## Technologies and Tools
-
-# 
-
-# \- Python
-
-# \- SQL
-
-# \- MySQL
-
-# \- Linux
-
-# \- Bash
-
-# \- Git
-
-# \- GitHub
-
-# \- Visual Studio Code
-
-# 
-
-# \## Project Status
-
-# 
-
-# This repository is actively maintained and will be expanded
-
-# throughout the training program.
-
-# 
-
-# \## Author
-
-# 
-
-# Dmytro Kit
-
-
-
+**Author:** Dmytro Kit
 
 
